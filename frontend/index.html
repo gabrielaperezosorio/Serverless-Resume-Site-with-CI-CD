@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyPortfolio - Gabriela Perez</title>
+  <!-- Editorial serif + clean geometric sans from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="top-banner">
+    <span>Open to Software Development, Database &amp; IT Support roles · Visitors: <strong id="visitor-count">--</strong></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">MyPortfolio.</a>
+      <nav class="nav-links">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+      </nav>
+      <a href="#contact" class="pill-btn">
+        <span class="dot"></span> Let's Connect
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section with Graph Paper Grid -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1 class="hero-title">
+        <span class="highlight-pink">the developer</span><br />
+        <span class="serif-line">building full-stack</span><br />
+        <span class="serif-line">
+          <span class="sticker-blue">Clean code, solid data,<br />and cloud-ready apps</span>
+          &amp; cloud apps
+        </span>
+      </h1>
+      <div class="hero-cta">
+        <a href="#projects" class="pill-btn">
+          <span class="dot"></span> View My Projects
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Green Marquee Ticker Bar -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>FULL-STACK DEVELOPMENT</span>
+      <span>•</span>
+      <span>DATABASE ENGINEERING</span>
+      <span>•</span>
+      <span>CLOUD &amp; CI/CD</span>
+      <span>•</span>
+      <span>TYPESCRIPT &amp; REACT</span>
+      <span>•</span>
+      <span>SQL SERVER &amp; POSTGRESQL</span>
+      <span>•</span>
+      <span>FULL-STACK DEVELOPMENT</span>
+      <span>•</span>
+      <span>DATABASE ENGINEERING</span>
+      <span>•</span>
+      <span>CLOUD &amp; CI/CD</span>
+    </div>
+  </div>
+
+  <!-- Intro Statement -->
+  <section id="skills" class="intro-section">
+    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+    <h2 class="section-heading">
+      For Clean Interfaces, Reliable Databases<br />And Automated Cloud Deployments.
+    </h2>
+    <p class="section-sub">
+      Computer Programming &amp; Analysis graduate based in London, Ontario—turning complex
+      ideas into clean web apps, structured SQL pipelines, and serverless infrastructure.
+    </p>
+
+    <div class="skills-sticker-wrap">
+      <span class="sticker-pink">MY CORE TECH STACK</span>
+    </div>
+    <ul class="skill-pills">
+      <li>JavaScript / TypeScript</li>
+      <li>React &amp; Node.js</li>
+      <li>Python · C# · Java · Go</li>
+      <li>SQL Server · PostgreSQL · MySQL</li>
+      <li>Terraform &amp; GitHub Actions</li>
+      <li>HTML5 · CSS3 · REST APIs</li>
+    </ul>
+  </section>
+
+  <!-- Color-Blocked Project Cards -->
+  <section id="projects" class="cards-section">
+    <div class="cards-grid">
+      <!-- Pink Card -->
+      <article class="feature-card card-pink">
+        <div class="card-top">
+          <span class="card-tag">CLOUD &amp; IAAS</span>
+          <div class="card-visual">☁️ / ⚡</div>
+        </div>
+        <div class="card-body">
+          <h3>Serverless Resume</h3>
+          <p>
+            Static site hosted on cloud storage + CDN with a serverless visitor counter,
+            Terraform infrastructure as code, and automated GitHub Actions pipelines.
+          </p>
+          <a href="https://github.com/gabrielaperezosorio/Serverless-Resume-Site-with-CI-CD" class="pill-btn small" target="_blank" rel="noreferrer">
+            <span class="dot"></span> View Repo
+          </a>
+        </div>
+      </article>
+
+      <!-- Blue Card -->
+      <article class="feature-card card-blue">
+        <div class="card-top">
+          <span class="card-tag">FULL-STACK APP</span>
+          <div class="card-visual">💻 / ⚛️</div>
+        </div>
+        <div class="card-body">
+          <h3>Roomify</h3>
+          <p>
+            Modern full-stack web application built with TypeScript, React, and structured
+            component architecture—focused on clean UI and maintainable state.
+          </p>
+          <a href="https://github.com/gabrielaperezosorio" class="pill-btn small" target="_blank" rel="noreferrer">
+            <span class="dot"></span> Explore Code
+          </a>
+        </div>
+      </article>
+
+      <!-- Green Card -->
+      <article class="feature-card card-green">
+        <div class="card-top">
+          <span class="card-tag">DATA &amp; APIS</span>
+          <div class="card-visual">🎧 / 🗄️</div>
+        </div>
+        <div class="card-body">
+          <h3>Spotify Playlist Finder</h3>
+          <p>
+            Custom playlist discovery app integrated with the Spotify REST API, paired with
+            hands-on SQL Server schema modeling (silver &amp; gold layers).
+          </p>
+          <a href="https://github.com/gabrielaperezosorio" class="pill-btn small" target="_blank" rel="noreferrer">
+            <span class="dot"></span> Learn More
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Split About / Experience Section -->
+  <section id="about" class="split-section">
+    <div class="split-text">
+      <p class="eyebrow-left">BACKGROUND &amp; EDUCATION</p>
+      <h2 class="serif-heading">About Me<br />&amp; Experience</h2>
+      <p class="split-lead">
+        Where Practical Problem-Solving Meets Full-Stack Engineering &amp; Real-World Grit.
+      </p>
+      <p class="split-copy">
+        I graduated with an Advanced Diploma in <strong>Computer Programming and Analysis</strong>
+        from Fanshawe College (Dean's Honour Roll) and completed the IBM Full Stack Software
+        Developer Professional Certificate. Alongside building projects and practicing SQL data
+        engineering, I bring strong teamwork and operational discipline from retail leadership
+        and high-volume warehouse environments.
+      </p>
+      <a href="#contact" class="pill-btn">
+        <span class="dot"></span> Say Hello — Open to Opportunities!
+      </a>
+    </div>
+
+    <div id="experience" class="split-card">
+      <div class="exp-item">
+        <span class="exp-date">2023 – 2025</span>
+        <h3>Fanshawe College</h3>
+        <p>Computer Programming &amp; Analysis · Dean's Honour Roll</p>
+      </div>
+      <div class="exp-item">
+        <span class="exp-date">2026</span>
+        <h3>IBM Full Stack Certificate</h3>
+        <p>Node.js, Express, REST APIs &amp; cloud-native fundamentals</p>
+      </div>
+      <div class="exp-item">
+        <span class="exp-date">2024 – Present</span>
+        <h3>Operations &amp; Team Leadership</h3>
+        <p>Costco Wholesale · Former Retail Team Lead at Masonville Mall</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pastel Footer / Contact -->
+  <footer id="contact" class="footer">
+    <div class="footer-inner">
+      <h2>Let's build something together.</h2>
+      <p>
+        <a href="https://github.com/gabrielaperezosorio" target="_blank" rel="noreferrer">GitHub</a>
+        ·
+        <a href="mailto:your.email@example.com">Email Me</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
